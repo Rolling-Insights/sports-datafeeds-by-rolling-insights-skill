@@ -39,7 +39,7 @@ list for reading without a call.
 | `get_schedule_week` | all nine | `sport`, `date`; same optional arguments as `get_schedule` |
 | `get_schedule_season` | all nine | `sport`, `season`; same optional arguments as `get_schedule` |
 | `get_live` | all nine | `sport`, `date`; `league` (soccer); `game_id` (darts / PGA) |
-| `get_play_by_play` | mlb, nba, nfl | `sport`, `game_id` (required) |
+| `get_play_by_play` | mlb, nba, nfl, nhl | `sport`, `game_id` (required) |
 | `get_player_info` | all nine | `sport`; `league` (soccer); `player_id` (darts) |
 | `get_player_stats` | all nine | `sport`, `season` (not for pga); `league` (soccer); `player_id` (darts); `team`, `player_name` (MCP-side filters) |
 | `get_team_info` | team sports | `sport`; `league` (soccer) |

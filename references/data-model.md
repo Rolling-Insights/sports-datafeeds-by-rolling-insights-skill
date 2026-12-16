@@ -19,7 +19,7 @@ quality is not covered here: a value that looks wrong is a bug report, not a rul
 
 - Schedule rows carry `game_ID` (a string). The same string is the row's `game_ID` on the live
   route for the same date, and the value of the `game_id` query parameter on play-by-play (MLB,
-  NBA, NFL) and on the darts and PGA routes that take one. Read it from a schedule; carry it
+  NBA, NFL, NHL) and on the darts and PGA routes that take one. Read it from a schedule; carry it
   verbatim.
 - Its form differs by sport and is not a contract: team sports show `YYYYMMDD-<away_team_ID>-<home_team_ID>`
   (`20260917-3-1`: Lions, 3, at Bills, 1); darts shows `YYYYMMDD-<event code>-<player_1_ID>-<player_2_ID>`.
